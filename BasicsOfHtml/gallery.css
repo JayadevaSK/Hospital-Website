@@ -1,0 +1,84 @@
+body{
+  background-image: url("https://as2.ftcdn.net/v2/jpg/07/43/73/33/1000_F_743733376_vGx9Dk6hPz2dQmbhN7U8t2y2BARt1EpT.jpg");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+} 
+.top-bar {
+  background-color: hsl(109, 100%, 20%);
+  color: white;
+  padding: 5px 0;
+  text-align: center;
+}
+
+.navbar-custom {
+  background-color: #17a137;
+  transition: background-color 0.3s;
+}
+
+.navbar-custom.transparent {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+  color: #fff;
+}
+
+.navbar-custom .nav-link {
+  transition: transform 0.3s ease;
+}
+
+.navbar-custom .nav-link:hover {
+  color: #ffcc00;
+  transform: scale(1.1);
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%281, 1, 1, 0.5%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.bouncing-card {
+  overflow: transparent;
+  position: relative;
+}
+
+.bouncing-card img {
+  transition: transform 0.3s ease;
+  display: block;
+  width: 100%;
+}
+
+.bouncing-card:hover img {
+  animation: bounce 0.5s infinite alternate;
+}
+
+@keyframes bounce {
+  0% {
+    transform: translateY(0);
+  }
+
+  100% {
+    transform: translateY(-10px);
+  }
+}
+
+img {
+  border: 1px solid;
+  border-radius: 25px;
+  box-shadow: 2px 3px 3px black;
+  width: 10px;
+  height: 10px;
+
+}
+
+.footer {
+  background-color: #333;
+  color: #fff;
+  padding: 20px 0;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 1rem;
+}

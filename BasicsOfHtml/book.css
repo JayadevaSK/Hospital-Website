@@ -1,0 +1,107 @@
+/* Custom CSS for Book Your Appointment Page */
+.hero-section {
+  background-image: url("D:/Downloads/Bookyourappointment.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 100px 0;
+  color: hwb(0 98% 2%);
+  text-shadow: 2px 2px 2px black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.hero-section .container {
+  background-color: rgba(0, 0, 0, 0.5); /* Transparent black background */
+  padding: 10px 10px;
+  border-radius: 10px; /* Optional: Adds rounded corners */
+  display: inline-block;
+  max-width: 60%; /* Optional: Adjusts the maximum width of the text container */
+}
+
+body{
+  background-image: url("https://as2.ftcdn.net/v2/jpg/07/43/73/33/1000_F_743733376_vGx9Dk6hPz2dQmbhN7U8t2y2BARt1EpT.jpg");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+} 
+
+.hero-section .display-4 {
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hero-section .lead {
+  font-size: 1.25rem;
+}
+
+.appointment-section .card {
+  border: 2px solid;
+  border-radius: 10px;
+  border-color: #17a137;
+}
+
+.appointment-section .card-body {
+  padding: 30px;
+}
+
+.appointment-section .form-label {
+  font-weight: bold;
+}
+
+.appointment-section .btn-primary {
+  background-color: #17a137;
+  border: none;
+  font-size: 1.25rem;
+  padding: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.appointment-section .btn-primary:hover {
+  background-color: hsl(109, 100%, 20%);
+}
+
+.top-bar {
+  background-color: hsl(109, 100%, 20%);
+  color: white;
+  padding: 5px 0;
+  text-align: center;
+}
+
+.navbar-custom {
+  background-color: #17a137;
+  transition: background-color 0.3s;
+}
+
+.navbar-custom.transparent {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+  color: #fff;
+}
+
+.navbar-custom .nav-link {
+  transition: transform 0.3s ease;
+}
+
+.navbar-custom .nav-link:hover {
+  color: #ffcc00;
+  transform: scale(1.1);
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%281, 1, 1, 0.5%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.footer {
+  background-color: #333;
+  color: #fff;
+  padding: 20px 0;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 1rem;
+}

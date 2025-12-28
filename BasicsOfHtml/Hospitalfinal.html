@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Souparnika Ayurvedalaya</title>
+  <link rel="stylesheet" href="hospitalfinal.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    .card-fixed-height {
+      height: 350px;
+      /* Adjust height as needed */
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card-img-top {
+      height: 150px;
+      /* Adjust height as needed */
+      object-fit: cover;
+    }
+
+    .card-body {
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .treatment-section h2 {
+      font-size: 2.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .treatment-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: none;
+      transition: transform 0.3s ease;
+    }
+
+    .treatment-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .treatment-card-body {
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .treatment-card-title {
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!--topbar-->
+  <div class="top-bar">
+    <div vlass="container">
+      <span>Contact us : (+91)099017 80522 | Email : souparnika.ayurvedalaya@gmail.com
+      </span>
+    </div>
+  </div>
+
+  <!---Navbar-->
+  <nav id="navbar" class="navbar navbar-expand-lg navbar-custom sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <img src="D:\Downloads\hospital logo.jpg" alt="Hospital Logo" style="width: 50px; height: 40px;"
+          class="d-inline-block align-text-top me-2">
+        Souparnika Ayurvedalaya</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="bi bi-list"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="Hospitalfinal.html"><i class="bi bi-house-door-fill"></i>Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="aboutus.html"><i class="bi bi-info-circle-fill"></i>About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#treatments"><i class="bi bi-heart-fill"></i>Treatments</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#doctors"><i class="bi bi-people-fill"></i>Doctors</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="book.html"><i class="bi bi-calendar-check-fill"></i> Booking</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#testimonials"><i class="bi bi-chat-left-fill"></i> Testimonials</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="gallery.html"><i class="bi bi-images"></i> Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact"><i class="bi bi-envelope-fill"></i>Contact us</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!---carousel-->
+  <div id="carouselExampleCaptions" class="carousel slide carousel-fade" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+        aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+        aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+        aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="C:\Users\DELL\OneDrive\Pictures\Screenshots\Screenshot 2024-08-05 175413.png" class="d-block w-100"
+          alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>All-inclusive Care</h5>
+          <p>Book Your Appointment Today</p>
+          <a href="book.html"><button class="btn btn-primary btn-lg">BOOK NOW</button></a>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="C:\Users\DELL\OneDrive\Desktop\Internship\images\411759987_751438393694376_1940945978785122972_n.jpg"
+          class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>All-inclusive Care</h5>
+          <p>Book Your Appointment Today</p>
+          <a href="book.html"><button class="btn btn-primary btn-lg">BOOK NOW</button></a>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="C:\Users\DELL\OneDrive\Desktop\Internship\images\Souparnika.jpg.jpg" class="d-block w-100" alt="...">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>All-inclusive Care</h5>
+          <p>Book Your Appointment Today</p>
+          <a href="book.html"><button class="btn btn-primary btn-lg">BOOK NOW</button></a>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <!---Home Future-->
+  <section class="home-future-bg">
+    <div class="container">
+      <div class="home-future-head">
+        <h2 font-style="chalkduster">"TRANSFORMING"
+          <br>"HEALTH CARE TO"
+          <br>
+          <span>"NEXT LEVEL"</span>
+        </h2>
+      </div>
+    </div>
+  </section>
+
+  <!--Overview Section-->
+  <section id="overview" class="overview">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6">
+          <h2>Overview</h2>
+          <p>Ayurveda is the ancient Indian system of natural and holistic medicine and also one of the oldest systems
+            of medicine in the world. Ayurveda means “the science of life” (the Sanskrit root Ayur means “longevity” or
+            “life” and veda means “science”).
+            While modern medicine has its primary focus on the disease management , Ayurveda bestows us with the
+            knowledge of how to prevent disease and then focuses on its management.
+            The knowledge of Ayurveda was passed on orally through a lineage of sages in India and was based on
+            systematic observations and researching nature. These systematic research findings were recorded in vast
+            treatises known as 'Samhitas' more than five thousand years ago. The oldest known texts on Ayurveda are the
+            Charaka Samhita, Sushruta Samhita, and the Ashtanga Hrudaya. <br>
+            the world for more than 100 years.<br>
+        </div>
+        <div class="col-lg-6">
+          <img src="C:\Users\DELL\OneDrive\Desktop\Internship\images\Souparnika.jpg.jpg" class="img-fluid rounded"
+            alt="About Us">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Success Stories Section -->
+  <section class="success-stories-section py-5 bg-light" id="testimonials">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-10">
+          <h2 class="text-center mb-4">Success Stories</h2>
+          <div class="row">
+            <div class="col-md-3">
+              <div class="card shadow-sm mb-5">
+                <img src="C:\Users\DELL\OneDrive\Pictures\Screenshots\Screenshot 2024-08-05 180927.png"
+                  class="card-img-top" alt="Krishnan V">
+                <div class="card-body">
+                  <h5 class="card-title">Smt. Madhavi</h5>
+                  <p class="card-text">Cephalalgia</p>
+
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card shadow-sm mb-5">
+                <img src="C:\Users\DELL\OneDrive\Pictures\Screenshots\Screenshot 2024-08-05 181356.png"
+                  class="card-img-top" alt="Jane Smith">
+                <div class="card-body">
+                  <h5 class="card-title">Mr. Ranganath</h5>
+                  <p class="card-text">Bronchial Asthma</p>
+
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card shadow-sm mb-5">
+                <img src="C:\Users\DELL\OneDrive\Pictures\Screenshots\Screenshot 2024-08-05 181540.png"
+                  class="card-img-top" alt="Michael Johnson">
+                <div class="card-body">
+                  <h5 class="card-title">Mr. Manjunath</h5>
+                  <p class="card-text">His child</p>
+
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="card shadow-sm mb-5">
+                <img src="D:\Downloads\testimonial-4.jpg" class="card-img-top" alt="Michael Johnson">
+                <div class="card-body">
+                  <h5 class="card-title">Baby Meena Sukumar</h5>
+                  <p class="card-text"></p>
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Treatment Section -->
+  <div class="container treatment-section" id="treatments">
+    <h2 class="text-center mb-5">Treatments</h2>
+    <div class="row">
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card treatment-card h-100">
+          <img src="D:\Downloads\0.73877400_1523541569_attachref.avif" class="card-img-top" alt="Cardiology">
+          <div class="card-body treatment-card-body">
+            <h5 class="card-title treatment-card-title">Garbhadana(Pre Conceptional care)</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card treatment-card h-100">
+          <img src="D:\Downloads\0.73877400_1523541569_attachref.avif" class="card-img-top"
+            alt="Cardio-Thoracic Surgery">
+          <div class="card-body treatment-card-body">
+            <h5 class="card-title treatment-card-title">Garbharaksha(Ante Natal Care)</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card treatment-card h-100">
+          <img src="D:\Downloads\0.73877400_1523541569_attachref.avif" class="card-img-top" alt="Neurology">
+          <div class="card-body treatment-card-body">
+            <h5 class="card-title treatment-card-title">Prasava Raksha(Post Natal Care)</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card treatment-card h-100">
+          <img src="D:\Downloads\0.73877400_1523541569_attachref.avif" class="card-img-top" alt="Neurosurgery">
+          <div class="card-body treatment-card-body">
+            <h5 class="card-title treatment-card-title">Weight loss treatment</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card treatment-card h-100">
+          <img src="D:\Downloads\0.73877400_1523541569_attachref.avif" class="card-img-top" alt="Nephrology">
+          <div class="card-body treatment-card-body">
+            <h5 class="card-title treatment-card-title">Weight gain treatment</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card treatment-card h-100">
+          <img src="D:\Downloads\0.73877400_1523541569_attachref.avif" class="card-img-top" alt="Urology">
+          <div class="card-body treatment-card-body">
+            <h5 class="card-title treatment-card-title">Sukhachikitsa Package</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card treatment-card h-100">
+          <img src="D:\Downloads\dhara.webp" class="card-img-top" alt="Oncology">
+          <div class="card-body treatment-card-body">
+            <h5 class="card-title treatment-card-title">Dhara</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card treatment-card h-100">
+          <img src="D:\Downloads\abhayanga.webp" class="card-img-top" alt="Surgical Oncology">
+          <div class="card-body treatment-card-body">
+            <h5 class="card-title treatment-card-title">Abhayanga</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card treatment-card h-100">
+          <img src="D:\Downloads\karna-poorana.webp" class="card-img-top" alt="Radiation Oncology">
+          <div class="card-body treatment-card-body">
+            <h5 class="card-title treatment-card-title">Karna-poorana</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card treatment-card h-100">
+          <img src="D:\Downloads\kadivasti.webp" class="card-img-top" alt="Pediatric Surgery">
+          <div class="card-body treatment-card-body">
+            <h5 class="card-title treatment-card-title">Kadivasti</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card treatment-card h-100">
+          <img src="D:\Downloads\nasya.webp" class="card-img-top" alt="Plastic Surgery">
+          <div class="card-body treatment-card-body">
+            <h5 class="card-title treatment-card-title">Nasya</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+        <div class="card treatment-card h-100">
+          <img src="D:\Downloads\netra-tarpan-500x500.webp" class="card-img-top" alt="Endocrinology">
+          <div class="card-body treatment-card-body">
+            <h5 class="card-title treatment-card-title">Netra Tarpan</h5>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Doctors Section -->
+  <section id="doctors" class="doctors py-5">
+    <div class="container">
+      <h2 class="text-center mb-5">Meet Our Doctors</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="doctor-item text-center">
+            <img src="C:\Users\DELL\OneDrive\Pictures\Screenshots\Dr Deepak.png" class="img-fluid rounded-circle mb-3"
+              alt="Doctor 1">
+            <h3 class="h5">DR. DEEPAK BSR</h3>
+            <p class="text-muted">BAMS, MD(Ayu)</p>
+          </div>
+        </div>
+        <!-- Add more doctors here if needed -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Us Section -->
+  <div class="container contact-section" id="contact">
+    <h2>Contact Us</h2>
+    <div class="row">
+      <div class="col-lg-6">
+        <p>If you have any questions or need further information, please feel free to contact us using the form below or
+          reach out to us at:</p>
+        <p><strong>Phone:</strong> +91 099017 80522</p>
+        <p><strong>Email:</strong> souparnika.ayurvedalaya@gmail.com
+        </p>
+        <p><strong>Address:</strong> OPP. SUDA COMMERCIAL COMPLEX, 100 FEET ROAD, NEAR POLICE CHOWKI, VINOBANAGAR
+          Shimoga, Karnataka, India 577204</p>
+      </div>
+      <div class="col-lg-6">
+        <form>
+          <div class="mb-3">
+            <label for="name" class="form-label">Name</label>
+            <input type="text" class="form-control" id="name" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" required>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn">Submit</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!--Map Section-->
+  <section>
+    <div class="c">
+      <center><img src="C:\Users\DELL\OneDrive\Pictures\Screenshots\Screenshot 2024-07-15 113922.png" alt="Cinque Terre"
+          width="1250" height="300"></center>
+      <div class="topright"><a
+          href="https://www.google.com/maps/place/Souparnika+Ayurvedalaya+-+Ayurvedic+Clinic+and+Panchakarma+center+in+Shimoga/@13.9460904,75.573638,17z/data=!3m1!4b1!4m6!3m5!1s0x3bbbaed4406e9b47:0xe324947210a09538!8m2!3d13.9460852!4d75.5762129!16s%2Fg%2F1yfpr1yn3?entry=ttu"
+          class="btn btn-dark">Get Directions</a></div>
+    </div>
+    </div>
+  </section>
+
+  <!--- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <h4>Contact Us</h4>
+          <p>Address: OPP. SUDA COMMERCIAL COMPLEX, 100 FEET ROAD, NEAR POLICE CHOWKI, VINOBANAGAR Shimoga, Karnataka,
+            India 577204</p>
+          <p>Phone: (+91)099017 80522</p>
+          <p>Email: souparnika.ayurvedalaya@gmail.com
+          </p>
+        </div>
+        <div class="col-md-6 text-end">
+          <h4>Follow Us</h4>
+          <a href="https://www.facebook.com/SouparnikaAyurvedalaya/"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-twitter"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', function () {
+      var navbar = document.getElementById('navbar');
+      if (window.scrollY > 10) {
+        navbar.classList.add('transparent');
+      } else {
+        navbar.classList.remove('transparent');
+      }
+    });
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
+    integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
+    crossorigin="anonymous"></script>
+  <script>
+    function initMap() {
+      var location = { lat: -25.344, lng: 131.036 };
+      var map = new google.maps.Map(document.getElementById('map'), {
+        zoom: 4,
+        center: location
+      });
+      var marker = new google.maps.Marker({
+        position: location,
+        map: map
+      });
+    }
+  </script>
+  <script async defer src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap"></script>
+</body>
+
+</html>
